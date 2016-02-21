@@ -1,4 +1,6 @@
-Welcome to the Zork_Daniel_Olondriz wiki!
+Welcome to my Zork Wiki!
+
+
 **BACKGROUND**
 
 The main character is presented as a detective who is following a serial murderer, who has
