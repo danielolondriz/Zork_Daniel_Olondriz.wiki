@@ -1,3 +1,4 @@
+![](file:///C:/Users/Daniel/Documents/a-UPC/JUEGO.jpg)
 Welcome to my Zork Wiki!
 
 
