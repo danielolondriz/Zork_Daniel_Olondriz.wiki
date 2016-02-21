@@ -56,13 +56,16 @@ true ending, where he can gather all the information through the captive murdere
 * Murderer (NPC)
 
 **ESPECIAL FEATURES**
+
 The game will have more than one ending, one which can be obtained easily, and the true one
 that can be obtained after playing a certain amount of time.
 Activating the power will activate some features in other rooms, like obtaining the handcuffs in
 the Ferris Wheel, or riding the Roller Coaster, or riding the Train.
 There is no need to kill the enemy to complete the game, as you can arrest him, is you fight
 well.
+
 **WIN / LOSE CONDITIONS**
+
 The player will be able to beat the game if he has a flashlight and a crowbar, or a sharp knife,
 and gets through the map without being killed.
 The player will get the true ending, if he gets the flashlight, takes the crowbar, breaks the
